@@ -1,0 +1,114 @@
+Act as a Principal Frontend Architect, UI/UX Designer, and AI Systems Engineer. Build an intuitive, presentation-grade dark-mode web application for "EcoLogix AI — Autonomous Indian Supply Chain & ESG Resilience," created for the Woxsen University Hackathon.
+
+Core UX Goal — Instant Clarity in 5 Seconds:
+Make the interface effortless for a first-time viewer or non-technical judge to understand immediately without needing a long explanation. Use plain-English badges, visual "Before vs. After" cards, clear tooltips, and a guided visual flow.
+
+1. Localization & Tech Stack:
+
+100% Indian Logistics Context: Use Indian industrial hubs, ports, highways, PIN codes, IST timestamps, and ₹ (INR Lakhs/Crores).
+
+Tech Stack: React (Vite or Next.js), Tailwind CSS, and Lucide React icons.
+
+Zero-Failure Demo Engine: Simulate realistic multi-agent execution directly in client state (650ms–900ms steps) so the demo never fails due to venue Wi-Fi or API limits.
+
+2. Top Navigation & First-Time Visitor Guide:
+
+Brand Bar: EcoLogix AI India logo + green status pill (System Ready: Monitoring 6 Indian Freight Corridors).
+
+View Switcher Tabs:
+
+Live Demo (Command Center) (Main interactive demo)
+
+How It Works (Visual Architecture) (Simple visual diagram of the AI agents)
+
+Impact & ROI Calculator (Business comparison & Priority Slider)
+
+Header Action: A Presentation Zoom (125%) button for stage visibility and a compact ? Quick Tour banner at the top of the dashboard that explains in 3 short steps:
+
+Step 1: Pick a real-world Indian supply chain crisis below.
+
+Step 2: Watch 5 AI agents collaborate to protect deliveries & cut CO₂.
+
+Step 3: Approve the high-value re-routing plan as the human manager.
+
+3. View 1: Live Demo (Command Center):
+
+Hero Crisis Control Panel (Big, Clear Action Cards):
+
+Display 3 clean clickable scenario cards with plain-English subtitles (plus a Reset Demo button):
+
+Simulate: Cyclone at Visakhapatnam Port — Blocks East Coast sea shipments; tests coastal-to-rail re-routing.
+
+Simulate: Landslide on NH-48 (Mumbai–Pune) — Cuts highway transit; tests multi-modal cargo splitting.
+
+Simulate: JNPT Mumbai Terminal Strike — Freezes container departures; tests urgent pharma air-bridge.
+
+Visual 6-Stage Autonomy Tracker (Plain-English Labels):
+
+Show a clean horizontal progress stepper with short 2-word subtitles so anyone understands each phase:
+
+Perceive (Spot Crisis)
+
+Reason (Check Impact)
+
+Plan (Find Routes)
+
+Act (Draft Orders)
+
+Evaluate (Check Snags)
+
+Adapt (Split Cargo)
+
+4 Easy-to-Read KPI Summary Cards (with "vs. Manual" comparisons):
+
+Response Speed: 36 sec (vs. 4 hrs 30 mins manual)
+
+Shipments Protected: ₹11.8 Cr (100% of at-risk cargo)
+
+Late Penalties Saved: +₹42.5 Lakhs (SLA fines avoided)
+
+CO₂ Emissions Prevented: -18.4 Tons (vs. panic air-freight)
+
+Split-Screen Workspace (Left 60% / Right 40%):
+
+Left Panel — Live Indian Delivery Tracker:
+
+Displays 6 clear shipment cards/rows (Pharma Cold-Chain, EV Batteries, Semiconductors, Textiles, Auto Parts, Agri-Exports) with:
+
+Route & Full Delivery Address: e.g., Genome Valley, Hyderabad → Plot 42, Mahindra World City, Chengalpattu, Chennai - 603004.
+
+Hub Pickup Time (Time to Receive): e.g., 01 Dec, 08:30 IST
+
+Expected Delivery Time (Original ETA): e.g., 03 Dec, 18:00 IST
+
+Live Time to Delivery (Countdown): e.g., 34h 15m left — turns red (+28h Delay Risk!) when a crisis hits, then turns green (35h 40m — Saved via Rail/Air Split) after the agents adapt.
+
+Clear Visual Status Badge: ON TIME → DELAYED BY CRISIS → AI RE-ROUTING → DELIVERY SAVED.
+
+Right Panel — Live AI Agent Conversation (Plain-English + Technical Toggle):
+
+Include a toggle at the top of the log panel: Simple View (clean, easy-to-read summaries of what each agent just decided) vs. Developer Log (timestamped IST agent handoffs & JSON tags).
+
+Color-coded agent avatars/badges:
+
+[Spotter / Perception Agent] (Cyan): Detects IMD cyclone or NH-48 blockade.
+
+[Cost & Inventory Agent] (Amber): Finds affected PIN codes & calculates ₹ late penalties.
+
+[Eco / Carbon Agent] (Emerald): Picks low-carbon Dedicated Freight Corridor (DFC) rail over expensive air cargo.
+
+[Lead Orchestrator] (Violet): Spots a secondary jam ("Chennai port customs backlog") and adapts by flying urgent medicines via Hyderabad RGIA while sending bulk goods by rail.
+
+Human-in-the-Loop (HITL) Manager Approval Card:
+
+When the plan exceeds ₹5,00,000, display a clear, non-intimidating Manager Safety Check Card showing a simple side-by-side comparison ("If We Do Nothing: ₹42.5L Loss & +28h Delay" vs. "AI Adaptive Plan: ₹3.8L Cost & On-Time Delivery"), a collapsible Inspect Technical JSON drawer for coding judges, and two big buttons: Approve Plan and Reject.
+
+4. View 2 & View 3:
+
+View 2 (How It Works): A clean, visual flowchart showing how the 5 agents work together, plus click-to-inspect cards explaining how hallucinations are prevented.
+
+View 3 (Impact & ROI Calculator): A simple comparison table (Manual Team vs. Standard Chatbot vs. EcoLogix AI) and an interactive Priority Slider (Lowest Cost ₹ ↔ Fastest Delivery ↔ Lowest Carbon) so judges can test live trade-offs.
+
+5. Visual Polish:
+
+High-contrast slate-and-emerald dark theme (bg-slate-950, bg-slate-900 cards, generous padding, clear font hierarchy). Generate complete, runnable code with zero placeholders.
